@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="285" viewBox="0 0 720 285" role="img">
+<title>קרדן כפול — חלוקת זווית הכיפוף</title><defs><style>
+text{font-family:Arial,'Noto Sans Hebrew','DejaVu Sans',sans-serif;text-anchor:middle}
+.he{font-size:19px;font-weight:600;fill:#23364a}
+.note{font-size:15px;fill:#53657a}
+.theta{font-size:25px;font-weight:600;fill:#137a45}
+.beta{font-size:25px;font-weight:600;fill:#bd690c}
+.sym{font-size:19px;fill:#23364a}
+.axis{stroke:#8493a4;stroke-width:1.8;stroke-dasharray:7 5;fill:none}
+.shaft{stroke:#91a3b9;stroke-width:15;stroke-linecap:round;fill:none}
+.angle{stroke:#bd690c;stroke-width:3;fill:none;stroke-linecap:round}
+.leader{stroke:#8493a4;stroke-width:1.5;fill:none}
+</style></defs><rect x="1" y="1" width="718" height="283" rx="13" fill="#f8fafc" stroke="#d3dce5" stroke-width="2"/><path class="shaft" d="M70 218 L310 123"/><path class="shaft" d="M310 123 L410 123"/><path class="shaft" d="M410 123 L650 218"/><path class="axis" d="M310 123 L225 123"/><path class="axis" d="M410 123 L495 123"/><path class="angle" d="M253 123 A57 57 0 0 0 257 143.98"/><path class="angle" d="M467 123 A57 57 0 0 1 463 143.98"/><text x="224" y="151" class="beta">β<tspan baseline-shift="sub" font-size="15">1</tspan></text><text x="497" y="151" class="beta">β<tspan baseline-shift="sub" font-size="15">2</tspan></text><g transform="translate(310 123)"><circle r="18" fill="#64788f" stroke="#fff" stroke-width="2"/><path d="M-9 -9 L9 9 M9 -9 L-9 9" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/></g><g transform="translate(410 123)"><circle r="18" fill="#64788f" stroke="#fff" stroke-width="2"/><path d="M-9 -9 L9 9 M9 -9 L-9 9" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/></g><text x="126" y="121" class="he" direction="rtl" unicode-bidi="embed">ציר כניסה</text><text x="126" y="145" class="theta">θ<tspan baseline-shift="sub" font-size="15">in</tspan></text><text x="360" y="37" class="he" direction="rtl" unicode-bidi="embed">ציר ביניים</text><text x="360" y="61" class="theta">θ<tspan baseline-shift="sub" font-size="15">m</tspan></text><text x="595" y="121" class="he" direction="rtl" unicode-bidi="embed">ציר יציאה</text><text x="595" y="145" class="theta">θ<tspan baseline-shift="sub" font-size="15">out</tspan></text><text x="360" y="202" class="beta">β = β₁ + β₂</text><text x="360" y="226" class="sym">בחלוקה סימטרית: β₁ = β₂ = β/2</text><path d="M25 249 H695" stroke="#d3dce5"/><text x="360" y="271" class="note" direction="rtl" unicode-bidi="embed">זווית הכיפוף הכוללת היא סכום זוויות המשנה בתצורה המישורית המוצגת.</text></svg>
