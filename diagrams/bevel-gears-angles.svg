@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="285" viewBox="0 0 720 285" role="img">
+<title>גלגלי שיניים קוניים — זוויות חרוטי הפסיעה</title><defs><style>
+text{font-family:Arial,'Noto Sans Hebrew','DejaVu Sans',sans-serif;text-anchor:middle}
+.he{font-size:19px;font-weight:600;fill:#23364a}
+.note{font-size:15px;fill:#53657a}
+.theta{font-size:25px;font-weight:600;fill:#137a45}
+.beta{font-size:25px;font-weight:600;fill:#bd690c}
+.sym{font-size:19px;fill:#23364a}
+.axis{stroke:#8493a4;stroke-width:1.8;stroke-dasharray:7 5;fill:none}
+.shaft{stroke:#91a3b9;stroke-width:15;stroke-linecap:round;fill:none}
+.angle{stroke:#bd690c;stroke-width:3;fill:none;stroke-linecap:round}
+.leader{stroke:#8493a4;stroke-width:1.5;fill:none}
+</style></defs><rect x="1" y="1" width="718" height="283" rx="13" fill="#f8fafc" stroke="#d3dce5" stroke-width="2"/><path class="shaft" d="M48 59 L360 59"/><path class="shaft" d="M360 59 L360 239"/><path d="M360 59 L200 219 L200 17 Z" fill="#dbeafe" fill-opacity=".85" stroke="#537594" stroke-width="2"/><path d="M360 59 L200 219 L520 219 Z" fill="#fde8c7" fill-opacity=".7" stroke="#a86d2e" stroke-width="2"/><path class="axis" d="M55 59 L360 59"/><path class="axis" d="M360 59 L360 239"/><path class="leader" d="M360 59 L200 219"/><path class="angle" d="M360 114 A55 55 0 0 1 321.11 97.89"/><path class="angle" d="M312.62 106.38 A67 67 0 0 1 293 59"/><text x="300" y="95" class="beta">δ₁</text><text x="339" y="128" class="beta">δ₂</text><path class="angle" d="M360 159 A100 100 0 0 1 260 59"/><text x="256" y="139" class="beta">Σ</text><text x="110" y="100" class="he" direction="rtl" unicode-bidi="embed">ציר כניסה</text><text x="110" y="124" class="theta">θ<tspan baseline-shift="sub" font-size="15">in</tspan></text><text x="556" y="145" class="he" direction="rtl" unicode-bidi="embed">ציר יציאה</text><text x="556" y="169" class="theta">θ<tspan baseline-shift="sub" font-size="15">out</tspan></text><text x="170" y="192" class="sym">z₁</text><text x="490" y="205" class="sym">z₂</text><text x="360" y="28" class="he" direction="rtl" unicode-bidi="embed">קודקוד משותף</text><path d="M25 249 H695" stroke="#d3dce5"/><text x="360" y="271" class="note" direction="rtl" unicode-bidi="embed">חתך סכמטי של חרוטי הפסיעה: Σ = δ₁ + δ₂; הזווית המוצגת היא 90°.</text></svg>
