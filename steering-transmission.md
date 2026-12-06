@@ -1,9 +1,8 @@
 # Steering Transmission — Solutions Survey
 
 ### Objective
-Identify and compare mechanical solutions for reducing or eliminating nonlinear angular transmission between the steering wheel and the steering rack input shaft.
 
-This preliminary survey is independent of the final chassis geometry. No final component selection or detailed design is intended at this stage.
+Identify and compare mechanical solutions for reducing or eliminating nonlinear angular transmission between the steering wheel and the steering rack input shaft.
 
 ### Candidate solutions
 
@@ -24,8 +23,3 @@ This preliminary survey is independent of the final chassis geometry. No final c
 - Commercial components, dimensions, mass and cost
 - Engineering references and relevant steering applications
 
-### Research status
-
-All five candidates are preliminary. Product specifications, sources, safety and competition-rule compliance remain to be verified. Final vehicle geometry and acceptable transmission-ratio variation are not yet established.
-
-Next: investigate the single Cardan joint as the baseline, then compare the remaining candidates.
