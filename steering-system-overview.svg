@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
-<title id="title">Steering system and research boundary</title>
-<desc id="desc">Conceptual diagram of steering wheel, input shaft, candidate coupling or transmission, output shaft and rack pinion, followed by rack, tie rods and front wheels. The amber region identifies the angular transmission under study.</desc>
+<title id="title">מערכת ההיגוי וגבולות המחקר</title>
+<desc id="desc">איור עקרוני של ההגה, ציר הכניסה, מנגנון העברת התנועה, ציר היציאה ופיניון המסרק. בהמשך מוצגים המסרק, מוטות הקישור והגלגלים הקדמיים. המסגרת הכתומה מסמנת את תחום המחקר.</desc>
 <defs>
  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#167287"/></marker>
  <style>
- text{font-family:Arial,Helvetica,sans-serif;fill:#172b40}
+ text{font-family:Arial,'Noto Sans Hebrew','DejaVu Sans',sans-serif;fill:#172b40}
  .label{font-size:20px;font-weight:600}
  .small{font-size:16px;fill:#526477}
  .leader{fill:none;stroke:#64778b;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -13,9 +13,9 @@
 </defs>
 <rect width="1100" height="650" rx="18" fill="#fff"/>
 <rect x="15" y="15" width="1070" height="620" rx="13" fill="none" stroke="#d7e1e8" stroke-width="2"/>
-<text x="550" y="45" text-anchor="middle" font-size="25" font-weight="700">Steering system — scope of investigation</text>
+<text x="550" y="45" font-size="25" font-weight="700" text-anchor="middle" direction="rtl" unicode-bidi="embed">מערכת ההיגוי — תחום המחקר</text>
 <rect x="90" y="66" width="920" height="344" rx="15" fill="#fff7e5" stroke="#c78a24" stroke-width="2.5" stroke-dasharray="8 6"/>
-<text x="110" y="95" font-size="17" font-weight="700" fill="#945900">IN SCOPE: ANGULAR TRANSMISSION</text>
+<text x="275" y="95" font-size="17" font-weight="700" fill="#945900" text-anchor="middle" direction="rtl" unicode-bidi="embed">תחום המחקר: העברה זוויתית</text>
 <!-- steering wheel -->
 <g transform="translate(240 164) rotate(-36)">
  <ellipse rx="39" ry="66" fill="#fff" stroke="#294c68" stroke-width="12"/>
@@ -33,8 +33,8 @@
 <path d="M431 230 L490 250 M548 250 L605 276" stroke="#294c68" stroke-width="14" stroke-linecap="round" fill="none"/>
 <circle cx="519" cy="250" r="28" fill="#fff" stroke="#b97916" stroke-width="3"/>
 <path d="M503 234 L535 266 M535 234 L503 266" stroke="#b97916" stroke-width="7" stroke-linecap="round"/>
-<text x="519" y="132" text-anchor="middle" class="label">Candidate mechanism</text>
-<text x="519" y="154" text-anchor="middle" class="small">Cardan / CV / gear transmission</text>
+<text x="519" y="132" class="label" text-anchor="middle" direction="rtl" unicode-bidi="embed">מנגנון העברת התנועה</text>
+<text x="519" y="154" class="small" text-anchor="middle" direction="rtl" unicode-bidi="embed">קרדן / מפרק מהירות קבועה / תמסורת</text>
 <path d="M519 161 V190" class="leader"/>
 <!-- output shaft and pinion -->
 <path d="M605 276 L750 380" class="shaft"/>
@@ -42,18 +42,18 @@
 <circle cx="750" cy="380" r="8" fill="#294c68"/>
 <!-- annotations -->
 <path d="M190 157 H150 V122 H112" class="leader"/>
-<text x="112" y="115" class="label">Steering wheel</text>
-<text x="112" y="245" class="label" fill="#945900">Input angle θin</text>
+<text x="151" y="115" class="label" text-anchor="middle" direction="rtl" unicode-bidi="embed">הגה</text>
+<text x="162" y="245" class="label" fill="#945900" text-anchor="middle" direction="rtl" unicode-bidi="embed">זווית כניסה</text><text x="162" y="265" text-anchor="middle" font-size="17" fill="#945900">θ<tspan baseline-shift="sub" font-size="12">in</tspan></text>
 <path d="M198 230 Q165 194 188 165" fill="none" stroke="#167287" stroke-width="2.5" marker-end="url(#arrow)"/>
-<text x="293" y="119" class="label">Input shaft</text>
+<text x="351" y="119" class="label" text-anchor="middle" direction="rtl" unicode-bidi="embed">ציר כניסה</text>
 <path d="M351 126 L324 177" class="leader"/>
-<text x="282" y="283" class="small">Bearing / shaft support</text>
+<text x="350" y="283" class="small" text-anchor="middle" direction="rtl" unicode-bidi="embed">מיסב / תמיכת ציר</text>
 <path d="M366 266 L351 223" class="leader"/>
-<text x="705" y="208" class="label">Output shaft</text>
+<text x="769" y="208" class="label" text-anchor="middle" direction="rtl" unicode-bidi="embed">ציר יציאה</text>
 <path d="M752 216 L680 329" class="leader"/>
-<text x="812" y="332" class="label">Rack input pinion</text>
+<text x="899" y="332" class="label" text-anchor="middle" direction="rtl" unicode-bidi="embed">פיניון המסרק</text>
 <path d="M804 337 L767 363" class="leader"/>
-<text x="812" y="378" class="label" fill="#945900">Output angle θout</text>
+<text x="903" y="378" class="label" fill="#945900" text-anchor="middle" direction="rtl" unicode-bidi="embed">זווית יציאה</text><text x="903" y="398" text-anchor="middle" font-size="17" fill="#945900">θ<tspan baseline-shift="sub" font-size="12">out</tspan></text>
 <path d="M782 391 Q796 373 781 355" fill="none" stroke="#167287" stroke-width="2.5" marker-end="url(#arrow)"/>
 <!-- rack and wheels, outside boundary -->
 <rect x="295" y="410" width="575" height="39" rx="6" fill="#e1e9ef" stroke="#294c68" stroke-width="2"/>
@@ -64,12 +64,12 @@
 <g fill="#33475b" stroke="#172b40" stroke-width="2"><rect x="91" y="421" width="48" height="112" rx="10" transform="rotate(-8 115 477)"/><rect x="963" y="421" width="48" height="112" rx="10" transform="rotate(8 987 477)"/></g>
 <path d="M149 477 H130 M952 477 H970" stroke="#526d82" stroke-width="9"/>
 <path d="M446 472 H664" stroke="#167287" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
-<text x="555" y="499" text-anchor="middle" class="label">Steering rack — linear motion x</text>
-<text x="200" y="515" class="small">Tie rod</text><path d="M218 498 L203 450" class="leader"/>
-<text x="884" y="515" class="small">Tie rod</text><path d="M906 498 L933 454" class="leader"/>
-<text x="114" y="559" text-anchor="middle" class="label">Left wheel</text>
-<text x="987" y="559" text-anchor="middle" class="label">Right wheel</text>
+<text x="555" y="499" class="label" text-anchor="middle" direction="rtl" unicode-bidi="embed">מסרק היגוי — תנועה קווית</text><text x="555" y="520" text-anchor="middle" font-size="17">x</text>
+<text x="230" y="515" class="small" text-anchor="middle" direction="rtl" unicode-bidi="embed">מוט קישור</text><path d="M218 498 L203 450" class="leader"/>
+<text x="884" y="515" class="small" text-anchor="middle" direction="rtl" unicode-bidi="embed">מוט קישור</text><path d="M906 498 L933 454" class="leader"/>
+<text x="114" y="559" class="label" text-anchor="middle" direction="rtl" unicode-bidi="embed">גלגל שמאלי</text>
+<text x="987" y="559" class="label" text-anchor="middle" direction="rtl" unicode-bidi="embed">גלגל ימני</text>
 <path d="M110 580 H990" stroke="#d7e1e8"/>
-<text x="550" y="602" text-anchor="middle" font-size="16" fill="#526477">Rack, tie rods and road wheels: shown for context, outside the current study.</text>
-<text x="550" y="622" text-anchor="middle" font-size="14" fill="#526477">Conceptual schematic — not actual BIU car geometry; not to scale.</text>
+<text x="550" y="602" font-size="16" fill="#526477" text-anchor="middle" direction="rtl" unicode-bidi="embed">המסרק, מוטות הקישור והגלגלים מוצגים להקשר בלבד, מחוץ לתחום המחקר.</text>
+<text x="550" y="622" font-size="14" fill="#526477" text-anchor="middle" direction="rtl" unicode-bidi="embed">איור עקרוני בלבד — אינו מייצג את גאומטריית הרכב של בר־אילן ואינו בקנה מידה.</text>
 </svg>
