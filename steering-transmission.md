@@ -457,9 +457,13 @@ g=\frac{d\theta_{\mathrm{out}}}{d\theta_{\mathrm{in}}}
 
 ## פתרון 5 — תמסורת גלגלי שיניים קוניים (Bevel Gear Transmission)
 
-![Bevel gear transmission](https://upload.wikimedia.org/wikipedia/commons/1/16/Bevel_gear.jpg)
+![הדמיית SolidWorks של זוג גלגלי שיניים קוניים](https://upload.wikimedia.org/wikipedia/commons/3/32/Engrenage_conique_concourant_14dts_mod5.svg)
 
-*צילום של זוג גלגלי שיניים קוניים ביישום תעשייתי, להמחשת שינוי כיוון הציר בלבד. מקור: [Wikimedia Commons — Audrius Meskauskas (Audriusa)](https://commons.wikimedia.org/wiki/File:Bevel_gear.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), ללא שינוי.*
+*הדמיה של זוג גלגלי שיניים קוניים בעלי 14 שיניים כל אחד. מקור: [Wikimedia Commons — Cdang](https://commons.wikimedia.org/wiki/File:Engrenage_conique_concourant_14dts_mod5.svg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), ללא שינוי.*
+
+![אנימציה תלת־ממדית של שני גלגלי שיניים קוניים](diagrams/bevel-gears-rotation.gif)
+
+*אנימציה סכמטית של זוג גלגלי שיניים קוניים זהים (Miter Gears), יחס העברה 1:1 וזווית בין הצירים של 90°. פרופיל השיניים להמחשה בלבד, לא מודל לייצור.*
 
 [▶ סרטון תלת־ממדי של זוג גלגלי שיניים קוניים ביחס 1:1 (Miter Gears)](https://www.youtube.com/watch?v=nXC2zgCHpLE) — Akshaya Simha.
 
