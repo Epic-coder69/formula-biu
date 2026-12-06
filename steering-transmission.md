@@ -44,6 +44,10 @@ e_\theta=\theta_{\mathrm{out}}-\theta_{\mathrm{in}},
 
 *מודל תלת־ממדי של מפרק יחיד: שני מזלגות ומצלב במרכז. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_DIN808_type-E_3D.png), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
 
+![אנימציה של מפרק קרדן יחיד מסתובב](https://upload.wikimedia.org/wikipedia/commons/a/aa/Cardan-joint_DIN808_type-E_3D_animated.gif)
+
+*אותו סוג מפרק בתנועה. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_DIN808_type-E_3D_animated.gif), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
+
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
 ```mermaid
