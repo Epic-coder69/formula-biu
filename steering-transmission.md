@@ -48,7 +48,7 @@ e_\theta=\theta_{\mathrm{out}}-\theta_{\mathrm{in}},
 
 ```mermaid
 flowchart LR
- A["Steering wheel"] --> B["Input shaft"] --> C["Single U-joint — β"] --> D["Rack pinion"]
+ A["הגה"] --> B["ציר כניסה"] --> C["מפרק קרדן יחיד — β"] --> D["פיניון המסרק"]
 ```
 
 ### מבנה ועקרון פעולה
