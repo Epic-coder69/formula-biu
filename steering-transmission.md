@@ -465,10 +465,6 @@ g=\frac{d\theta_{\mathrm{out}}}{d\theta_{\mathrm{in}}}
 
 *אנימציה סכמטית של זוג גלגלי שיניים קוניים זהים (Miter Gears), יחס העברה 1:1 וזווית בין הצירים של 90°. פרופיל השיניים להמחשה בלבד, לא מודל לייצור.*
 
-[▶ סרטון תלת־ממדי של זוג גלגלי שיניים קוניים ביחס 1:1 (Miter Gears)](https://www.youtube.com/watch?v=nXC2zgCHpLE) — Akshaya Simha.
-
-[אנימציה נוספת של תמסורת קונית — 507 Mechanical Movements, מס׳ 25](https://507movements.com/mm_025.html).
-
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
 ```mermaid
