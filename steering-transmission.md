@@ -36,16 +36,6 @@ e_\theta=\theta_{\mathrm{out}}-\theta_{\mathrm{in}},
 
 כאשר $\varepsilon_g$ מציג לנו את הסטייה ביחס ההעברה, והמשוואה בשמאל של $e_\theta$ מייצגת לנו את ההבדל בין זווית הכניסה לזווית היציאה.
 
-אם המסרק נע מרחק $p$ לסיבוב מלא של הפיניון (Pinion), אז במודל מסרק אידיאלי:
-
-```math
-x-x_0=\frac{p}{2\pi}(\theta_{\mathrm{out}}-\theta_{\mathrm{out},0}),
-\qquad
-\frac{dx}{d\theta_{\mathrm{in}}}=\frac{p}{2\pi}g
-```
-
-נתון העבודה הקודם של הצוות היה $p=119.6$ מ״מ לסיבוב; יש לאמת מול דגם המסרק בפועל. הוא אינו קובע את זווית העבודה של המפרק.
-
 ---
 
 ## פתרון 1 — מפרק קרדן יחיד (Single Cardan / Hooke Universal Joint)
