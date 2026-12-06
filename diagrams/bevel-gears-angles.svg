@@ -10,4 +10,16 @@ text{font-family:Arial,'Noto Sans Hebrew','DejaVu Sans',sans-serif;text-anchor:m
 .shaft{stroke:#91a3b9;stroke-width:15;stroke-linecap:round;fill:none}
 .angle{stroke:#bd690c;stroke-width:3;fill:none;stroke-linecap:round}
 .leader{stroke:#8493a4;stroke-width:1.5;fill:none}
-</style></defs><rect x="1" y="1" width="718" height="283" rx="13" fill="#f8fafc" stroke="#d3dce5" stroke-width="2"/><path class="shaft" d="M48 59 L360 59"/><path class="shaft" d="M360 59 L360 239"/><path d="M360 59 L200 219 L200 17 Z" fill="#dbeafe" fill-opacity=".85" stroke="#537594" stroke-width="2"/><path d="M360 59 L200 219 L520 219 Z" fill="#fde8c7" fill-opacity=".7" stroke="#a86d2e" stroke-width="2"/><path class="axis" d="M55 59 L360 59"/><path class="axis" d="M360 59 L360 239"/><path class="leader" d="M360 59 L200 219"/><path class="angle" d="M360 114 A55 55 0 0 1 321.11 97.89"/><path class="angle" d="M312.62 106.38 A67 67 0 0 1 293 59"/><text x="300" y="95" class="beta">δ₁</text><text x="339" y="128" class="beta">δ₂</text><path class="angle" d="M360 159 A100 100 0 0 1 260 59"/><text x="256" y="139" class="beta">Σ</text><text x="110" y="100" class="he" direction="rtl" unicode-bidi="embed">ציר כניסה</text><text x="110" y="124" class="theta">θ<tspan baseline-shift="sub" font-size="15">in</tspan></text><text x="556" y="145" class="he" direction="rtl" unicode-bidi="embed">ציר יציאה</text><text x="556" y="169" class="theta">θ<tspan baseline-shift="sub" font-size="15">out</tspan></text><text x="170" y="192" class="sym">z₁</text><text x="490" y="205" class="sym">z₂</text><text x="360" y="28" class="he" direction="rtl" unicode-bidi="embed">קודקוד משותף</text><path d="M25 249 H695" stroke="#d3dce5"/><text x="360" y="271" class="note" direction="rtl" unicode-bidi="embed">חתך סכמטי של חרוטי הפסיעה: Σ = δ₁ + δ₂; הזווית המוצגת היא 90°.</text></svg>
+</style></defs><rect x="1" y="1" width="718" height="283" rx="13" fill="#f8fafc" stroke="#d3dce5" stroke-width="2"/><path class="shaft" d="M55 110 H380 M380 110 V237"/>
+<path d="M380 110 L290 20 L290 200 Z" fill="#dbeafe" fill-opacity=".85" stroke="#537594" stroke-width="2"/>
+<path d="M380 110 L290 200 L470 200 Z" fill="#fde8c7" fill-opacity=".7" stroke="#a86d2e" stroke-width="2"/>
+<path class="axis" d="M55 110 H380 V237"/><path class="leader" d="M380 110 L290 200"/>
+<path class="angle" d="M325 110 A55 55 0 0 0 341.11 148.89"/>
+<path class="angle" d="M341.11 148.89 A55 55 0 0 0 380 165"/>
+<path class="angle" d="M270 110 A110 110 0 0 0 380 220"/>
+<circle cx="380" cy="110" r="4" fill="#23364a"/>
+<text x="306" y="137" class="beta">δ₁</text><text x="365" y="186" class="beta">δ₂</text><text x="290" y="218" class="beta">Σ</text>
+<text x="150" y="55" class="he" direction="rtl" unicode-bidi="embed">ציר כניסה</text><text x="150" y="79" class="theta">θ<tspan baseline-shift="sub" font-size="15">in</tspan></text>
+<text x="565" y="170" class="he" direction="rtl" unicode-bidi="embed">ציר יציאה</text><text x="565" y="194" class="theta">θ<tspan baseline-shift="sub" font-size="15">out</tspan></text><path class="leader" d="M505 188 L385 227"/>
+<text x="255" y="49" class="sym">z₁</text><text x="460" y="229" class="sym">z₂</text>
+<text x="447" y="55" class="he" direction="rtl" unicode-bidi="embed">קודקוד משותף</text><path class="leader" d="M420 62 L384 105"/><path d="M25 249 H695" stroke="#d3dce5"/><text x="360" y="271" class="note" direction="rtl" unicode-bidi="embed">חתך סכמטי של חרוטי הפסיעה: Σ = δ₁ + δ₂; הזווית המוצגת היא 90°.</text></svg>
