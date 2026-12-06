@@ -260,26 +260,6 @@ g_{\max}=\max(k,k^{-1})
 | 30° | 25° | 4.65% |
 | 30° | 20° | 8.51% |
 
-### השפעת תיאום המופע
-
-אפשר להגדיר פונקציית העברה רציפה של מפרק יחיד:
-
-```math
-F_\beta(t)=\mathrm{unwrap}[\mathrm{atan2}(\cos\beta\sin t,\cos t)]
-```
-
-ולהציג מודל מישורי שבו $\phi$ היא סטיית המופע מהסידור המבטל (לא הזווית הפיזית בין המזלגות ללא הגדרת ייחוס):
-
-```math
-\theta_{\mathrm{out}}=F_{\beta_2}^{-1}(F_{\beta_1}(\theta_{\mathrm{in}})+\phi)-F_{\beta_2}^{-1}(\phi)
-```
-
-```math
-g=\frac{F'_{\beta_1}(\theta_{\mathrm{in}})}{F'_{\beta_2}(F_{\beta_2}^{-1}(F_{\beta_1}(\theta_{\mathrm{in}})+\phi))}
-```
-
-כאשר $\phi=0$ וזוויות העבודה שוות, הביטול מלא. גם כשיחס הכניסה ליציאה קבוע, ציר הביניים עצמו עדיין מסתובב באופן לא אחיד. בתצורה תלת־ממדית יש לחשב גם את מישורי הכיפוף והכיוון היחסי של המזלגות; שוויון זוויות בלבד אינו מספיק.
-
 ## פתרון 3 — מפרק קרדן כפול קומפקטי (Double Cardan Joint)
 
 ![Double Cardan joint](https://upload.wikimedia.org/wikipedia/commons/8/8e/Cardan-joint_DIN808_type-D_w-arrangement_3D.png)
