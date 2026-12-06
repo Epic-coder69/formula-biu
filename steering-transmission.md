@@ -58,6 +58,10 @@ x-x_0=\frac{p}{2\pi}(\theta_{\mathrm{out}}-\theta_{\mathrm{out},0}),
 
 ## פתרון 1 — מפרק קרדן יחיד (Single Cardan / Hooke Universal Joint)
 
+![Single Cardan joint](https://upload.wikimedia.org/wikipedia/commons/6/66/Cardan-joint_DIN808_type-E_3D.png)
+
+*מודל תלת־ממדי של מפרק יחיד: שני מזלגות ומצלב במרכז. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_DIN808_type-E_3D.png), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
+
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
 ```mermaid
@@ -170,6 +174,10 @@ e_\theta\simeq-\frac{\beta^2}{4}\sin(2\theta)
 
 ## פתרון 2 — שני מפרקי קרדן נפרדים (Dual Cardan / Two U-Joints)
 
+![Dual Cardan joints](https://upload.wikimedia.org/wikipedia/commons/b/bb/Cardan-joint_intermediate-shaft_3D.png)
+
+*שני מפרקים נפרדים עם ציר ביניים בתצורת Z. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_intermediate-shaft_3D.png), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
+
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
 ```mermaid
@@ -278,6 +286,10 @@ g=\frac{F'_{\beta_1}(\theta_{\mathrm{in}})}{F'_{\beta_2}(F_{\beta_2}^{-1}(F_{\be
 
 ## פתרון 3 — מפרק קרדן כפול קומפקטי (Double Cardan Joint)
 
+![Double Cardan joint](https://upload.wikimedia.org/wikipedia/commons/8/8e/Cardan-joint_DIN808_type-D_w-arrangement_3D.png)
+
+*מפרק כפול קומפקטי בתצורת W. האיור אינו מוכיח קיום מנגנון מרכוז. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_DIN808_type-D_w-arrangement_3D.png), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
+
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
 ```mermaid
@@ -354,6 +366,10 @@ k=\frac{\cos(\beta/2+\Delta)}{\cos(\beta/2-\Delta)}
 
 ## פתרון 4 — מפרק מהירות קבועה (Constant Velocity Joint / CV Joint)
 
+![Rzeppa CV joint](https://upload.wikimedia.org/wikipedia/commons/d/d5/Joint_homocin%C3%A9tique_Rzeppa_3D.png)
+
+*המחשה תלת־ממדית של מפרק רזפה המציגה את הכדורים, המסילות והצירים. מקור: [Wikimedia Commons — Anrp](https://commons.wikimedia.org/wiki/File:Joint_homocin%C3%A9tique_Rzeppa_3D.png), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), ללא שינוי.*
+
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
 ```mermaid
@@ -419,6 +435,10 @@ g=1,\qquad \varepsilon_g=0
 ---
 
 ## פתרון 5 — תמסורת גלגלי שיניים קוניים (Bevel Gear Transmission)
+
+![Bevel gear transmission](https://upload.wikimedia.org/wikipedia/commons/1/16/Bevel_gear.jpg)
+
+*צילום של זוג גלגלי שיניים קוניים ביישום תעשייתי, להמחשת שינוי כיוון הציר בלבד. מקור: [Wikimedia Commons — Audrius Meskauskas (Audriusa)](https://commons.wikimedia.org/wiki/File:Bevel_gear.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), ללא שינוי.*
 
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
