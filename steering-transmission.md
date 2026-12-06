@@ -151,6 +151,10 @@ e_\theta\simeq-\frac{\beta^2}{4}\sin(2\theta)
 
 *שני מפרקים נפרדים עם ציר ביניים בתצורת Z. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_intermediate-shaft_3D.png), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
 
+![אנימציה של שני מפרקי קרדן וציר ביניים](https://upload.wikimedia.org/wikipedia/commons/1/15/Cardan-joint_intermediate-shaft_3D_animated.gif)
+
+*שני מפרקי קרדן בתנועה. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_intermediate-shaft_3D_animated.gif), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
+
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
 ```mermaid
@@ -252,6 +256,10 @@ g=\frac{F'_{\beta_1}(\theta_{\mathrm{in}})}{F'_{\beta_2}(F_{\beta_2}^{-1}(F_{\be
 
 *מפרק כפול קומפקטי בתצורת W. האיור אינו מוכיח קיום מנגנון מרכוז. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_DIN808_type-D_w-arrangement_3D.png), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
 
+![אנימציה של מפרק קרדן כפול](https://upload.wikimedia.org/wikipedia/commons/a/a3/Cardan-joint_DIN808_type-D_w-arrangement_3D_animated.gif)
+
+*מפרק קרדן כפול בתנועה. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_DIN808_type-D_w-arrangement_3D_animated.gif), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
+
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
 ```mermaid
@@ -332,6 +340,10 @@ k=\frac{\cos(\beta/2+\Delta)}{\cos(\beta/2-\Delta)}
 
 *המחשה תלת־ממדית של מפרק רזפה המציגה את הכדורים, המסילות והצירים. מקור: [Wikimedia Commons — Anrp](https://commons.wikimedia.org/wiki/File:Joint_homocin%C3%A9tique_Rzeppa_3D.png), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), ללא שינוי.*
 
+![אנימציה של מפרק CV עם מעטפת שקופה](https://upload.wikimedia.org/wikipedia/commons/5/57/CV-Joint-WithTransparency.gif)
+
+*מפרק מהירות קבועה בתנועה, עם מעטפת שקופה להמחשת המבנה הפנימי. מקור: [Wikimedia Commons — MichaelFrey](https://commons.wikimedia.org/wiki/File:CV-Joint-WithTransparency.gif), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), ללא שינוי.*
+
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
 ```mermaid
@@ -393,6 +405,10 @@ g=1,\qquad \varepsilon_g=0
 ![Bevel gear transmission](https://upload.wikimedia.org/wikipedia/commons/1/16/Bevel_gear.jpg)
 
 *צילום של זוג גלגלי שיניים קוניים ביישום תעשייתי, להמחשת שינוי כיוון הציר בלבד. מקור: [Wikimedia Commons — Audrius Meskauskas (Audriusa)](https://commons.wikimedia.org/wiki/File:Bevel_gear.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), ללא שינוי.*
+
+[▶ סרטון תלת־ממדי של זוג גלגלי שיניים קוניים ביחס 1:1 (Miter Gears)](https://www.youtube.com/watch?v=nXC2zgCHpLE) — Akshaya Simha.
+
+[אנימציה נוספת של תמסורת קונית — 507 Mechanical Movements, מס׳ 25](https://507movements.com/mm_025.html).
 
 תרשים עקרוני של שרשרת העברת התנועה (לא שרטוט גאומטרי או בקנה מידה):
 
