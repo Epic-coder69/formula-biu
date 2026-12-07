@@ -91,6 +91,10 @@ flowchart LR
 
 **הצעת תכן קיימת של הצוות — FS-ST-234 (Column Flange)**
 
+<img src="diagrams/custom-flange-fs-st-234.svg" alt="FS-ST-234 custom flange — front and side views with nominal dimensions" width="620">
+
+*שרטוט המחשה על בסיס המידות המוצעות; אינו מודל ה-CAD המקורי או שרטוט ייצור מאושר.*
+
 | פרמטר | מפרט מוצע |
 | --- | --- |
 | מזהה רכיב | FS-ST-234 |
