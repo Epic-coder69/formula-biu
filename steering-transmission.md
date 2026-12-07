@@ -27,6 +27,10 @@ flowchart LR
 
 ### 2.1 גלגל ההגה — Sparco P310
 
+<img src="https://www.kseriesparts.com/graphics/00000001/015P310F2SN_500x419.jpg" alt="Sparco P310 — 015P310F2SN" width="360">
+
+*תמונת המוצר: [K Series Parts](https://www.kseriesparts.com/SPA-015P310F2SN.html).*
+
 | פרמטר | מפרט |
 | --- | --- |
 | יצרן ודגם | Sparco P310 |
@@ -39,6 +43,10 @@ flowchart LR
 [דף המוצר ותמונות — Sparco Japan](https://www.sparco-japan.com/sparco-products/steering-wheel/sw-p310/) · [מפרט משווק](https://www.driftshop.com/sparco-p310-flat-steering-wheel-black-suede-black-spokes.html) · [מידות](https://www.jegs.com/i/sparco-879-015p310f2sn-p-310-steering-wheel-diameter-310mm-x-260mm)
 
 ### 2.2 מנגנון שחרור מהיר — Sparco Quick Release
+
+<img src="https://www.rallyshop.pl/galerie/q/quick-release-sparco-015r98t_116581.jpg" alt="Sparco Quick Release — 015R98TU" width="360">
+
+*תמונת המוצר: [RallyShop](https://www.rallyshop.pl/index.php?p69301%2Cquick-release-sparco-015r98tu).*
 
 | פרמטר | מפרט |
 | --- | --- |
@@ -68,6 +76,18 @@ flowchart LR
 | RS PRO 790-6788 | חלופה מתועדת למפרק יחיד עם מיסוב מחטים; קדח נומינלי 16 מ״מ לפי המפרט המתועד. התאמתו לתכן הנוכחי טרם אומתה. |
 
 [UC009 — דף מוצר](https://www.amazon.com/dp/B0BJZN4WPL) · [RS PRO 790-6788 — דף ספק](https://il.rsdelivers.com/product/rs-pro/rs-pro-universal-joint-single-needle-roller-bore-16mm/7906788)
+
+**UC009 — המחשה של סוג המפרק**
+
+<img src="https://i.ebayimg.com/images/g/iVYAAOSwaDVmB4z1/s-l1600.jpg" alt="דוגמה למפרק קרדן עם קצות Double D בגודל 1 ו-3/4 אינץ׳" width="360">
+
+*תמונה להמחשה בלבד של מפרק מסוג 1" DD × 3/4" DD; לא אומת שהיא של המק״ט UC009. [מקור התמונה](https://www.ebay.com/itm/395305030888).*
+
+**RS PRO 790-6788 — חלופה**
+
+<img src="https://media.rs-online.com/F7906788-01.jpg" alt="RS PRO 790-6788 universal joint" width="360">
+
+*תמונת המוצר: [RS](https://za.rs-online.com/web/p/universal-joints/7906788).*
 
 הופעת דגם של מפרק יחיד ברשימה אינה חזרה לפתרון של קרדן יחיד: המטרה היא להשתמש בשני מפרקים בתיאום מופע ובזוויות עבודה שוות ככל האפשר.
 
@@ -316,6 +336,10 @@ g=1,\qquad \varepsilon_g=0
 שיקולי תכנון: מהלך המסרק, תנועה קווית לסיבוב הפיניון, חופש מכאני, כיוון ההתקנה, קיבוע לשלדה ומעצורי היגוי.
 
 ### 5.1 KAZ Technologies Steering Rack
+
+<img src="https://kaz-technologies.myshopify.com/cdn/shop/products/FSAE-006-001-00_2014Mar15__MG_2282_1024x1024.jpg?v=1396036190" alt="KAZ Technologies Formula SAE Steering Rack" width="480">
+
+*תמונת המוצר: [KAZ Technologies](https://kaz-technologies.myshopify.com/products/steering-rack).*
 
 | פרמטר | מפרט קטלוגי |
 | --- | --- |
