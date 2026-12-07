@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+<title>Lower steering shaft connection interfaces</title>
+<rect width="760" height="420" rx="12" fill="#181a1c"/>
+<g font-family="Arial,sans-serif" fill="#f8fafc">
+<text x="24" y="32" font-size="20" font-weight="bold">Upper end — U-Joint interface</text>
+<g transform="translate(20 20)">
+<rect x="40" y="68" width="86" height="42" rx="5" fill="#94a3b8" stroke="#64748b" transform="rotate(25 120 89)"/>
+<path d="M117 55 H201 V70 H228 V108 H201 V123 H117 Z" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+<circle cx="123" cy="89" r="27" fill="#475569" stroke="#cbd5e1" stroke-width="2"/><circle cx="123" cy="89" r="10" fill="#cbd5e1"/>
+<ellipse cx="228" cy="89" rx="8" ry="19" fill="#1e293b" stroke="#94a3b8"/>
+<rect x="365" y="70" width="307" height="38" rx="3" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+<path d="M354 89 H252 M252 89 l13 -8 m-13 8 l13 8" fill="none" stroke="#fbbf24" stroke-width="3"/>
+<path d="M229 65 V38 H188" fill="none" stroke="#cbd5e1"/>
+<text x="181" y="32" font-size="15" text-anchor="middle">Connection bore</text>
+<text x="300" y="66" fill="#fbbf24" font-size="15" text-anchor="middle">Insertion</text>
+<text x="148" y="151" font-size="16" text-anchor="middle">U-Joint / Yoke</text><text x="519" y="151" font-size="16" text-anchor="middle">Lower steering shaft</text>
+</g>
+<path d="M24 202 H736" stroke="#475569"/>
+<text x="24" y="235" font-size="20" font-weight="bold">Lower end — KAZ coupler and pinion</text>
+<rect x="34" y="288" width="226" height="40" rx="3" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+<rect x="296" y="270" width="153" height="76" rx="5" fill="#64748b" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="296" cy="308" rx="10" ry="21" fill="#1e293b" stroke="#94a3b8"/>
+<ellipse cx="449" cy="308" rx="9" ry="16" fill="#1e293b" stroke="#94a3b8"/>
+<rect x="500" y="291" width="129" height="34" fill="#b5a27b" stroke="#897347"/>
+<path d="M500 296 H629 M500 302 H629 M500 308 H629 M500 314 H629 M500 320 H629" stroke="#78674a" stroke-width="1.5"/>
+<rect x="629" y="266" width="84" height="84" rx="6" fill="#64748b" stroke="#94a3b8"/>
+<path d="M17 308 H735" stroke="#e2e8f0" stroke-dasharray="7 6" opacity=".45"/>
+<text x="145" y="274" font-size="16" text-anchor="middle">Ø19.05 mm</text><text x="564" y="276" font-size="16" text-anchor="middle">5/8&quot;-36 spline</text>
+<text x="145" y="376" font-size="16" text-anchor="middle">Lower shaft</text><text x="372" y="376" font-size="16" text-anchor="middle">KAZ coupler</text><text x="564" y="376" font-size="16" text-anchor="middle">Pinion</text><text x="671" y="376" font-size="16" text-anchor="middle">Rack</text>
+<text x="380" y="406" font-size="13" fill="#cbd5e1" text-anchor="middle">Conceptual exploded views — not to scale; retention details not shown</text>
+</g></svg>
