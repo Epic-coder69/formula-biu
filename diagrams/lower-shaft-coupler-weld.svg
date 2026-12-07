@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1272 548" width="1272" height="548">
+<title>Possible weld between lower steering shaft and KAZ coupler</title>
+<rect width="1272" height="548" fill="#18191b"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="42" fill="#fff">
+<rect x="83" y="239" width="533" height="132" rx="7" fill="#94a3b8" stroke="#64748b" stroke-width="5"/>
+<rect x="507" y="180" width="452" height="250" rx="12" fill="#64748b" fill-opacity=".42" stroke="#64748b" stroke-width="5"/>
+<rect x="777" y="254" width="451" height="101" fill="#b5a27b" stroke="#897347" stroke-width="4"/>
+<path d="M777 267 H1228 M777 286 H1228 M777 305 H1228 M777 324 H1228 M777 343 H1228" stroke="#78674a" stroke-width="5"/>
+<path d="M507 239 V199 L465 239 Z M507 371 V412 L465 371 Z" fill="#f59e0b" stroke="#d97706" stroke-width="4"/>
+<path d="M484 203 V110 H289" fill="none" stroke="#d97706" stroke-width="4"/>
+<text x="149" y="82" fill="#d97706">Possible weld</text>
+<text x="199" y="204">Ø19.05 mm</text>
+<text x="1006" y="212">5/8&quot;-36</text>
+<text x="194" y="500">Lower Shaft</text>
+<text x="652" y="500">Coupler</text>
+<text x="1044" y="500">Pinion</text>
+</g></svg>
