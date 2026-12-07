@@ -64,6 +64,10 @@ flowchart LR
 
 #### חלופה 1 — רכישת QSP Motorsport QS-QR10-PLATE
 
+<img src="https://www.ddesign.nu/img/bilder/artiklar/zoom/QS-QR10-PLATE_1.jpg?m=1758788107&amp;w=720" alt="QSP Motorsport QS-QR10-PLATE — weld-on steering shaft flange" width="360">
+
+*תמונת המוצר לפי המק״ט QS-QR10-PLATE: [DDESIGN](https://www.ddesign.nu/sv/svetsflans-rattaxel-qsp-products).*
+
 **מצב:** מועמד מסחרי לרכישה, לא רכיב שאושר או הוזמן. האוגן מחבר את מנגנון השחרור המהיר לציר ההיגוי העליון: חיבור בברגים למנגנון, וריתוך לציר.
 
 | פרמטר | מפרט לפי המשווקים |
