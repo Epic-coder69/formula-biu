@@ -166,7 +166,7 @@ i_s=\frac{d\theta_{\mathrm{in}}}{d\delta}
 
 ### פתרון 1 — שני מפרקי קרדן נפרדים (Dual Cardan / Two U-Joints)
 
-![Dual Cardan joints](https://upload.wikimedia.org/wikipedia/commons/b/bb/Cardan-joint_intermediate-shaft_3D.png)
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Cardan-joint_intermediate-shaft_3D.png" alt="Dual Cardan joints" width="360">
 
 *שני מפרקים נפרדים עם ציר ביניים בתצורת Z. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_intermediate-shaft_3D.png), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
 
@@ -234,7 +234,7 @@ g_{\max}=\max(k,k^{-1})
 
 ### פתרון 2 — מפרק קרדן כפול קומפקטי (Double Cardan Joint)
 
-![Double Cardan joint](https://upload.wikimedia.org/wikipedia/commons/8/8e/Cardan-joint_DIN808_type-D_w-arrangement_3D.png)
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Cardan-joint_DIN808_type-D_w-arrangement_3D.png" alt="Double Cardan joint" width="360">
 
 *מפרק כפול קומפקטי בתצורת W. האיור אינו מוכיח קיום מנגנון מרכוז. מקור: [Wikimedia Commons — Silberwolf](https://commons.wikimedia.org/wiki/File:Cardan-joint_DIN808_type-D_w-arrangement_3D.png), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), ללא שינוי.*
 
