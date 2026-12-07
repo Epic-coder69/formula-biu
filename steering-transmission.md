@@ -164,7 +164,7 @@ i_s=\frac{d\theta_{\mathrm{in}}}{d\delta}
 
 ---
 
-### 4.1 פתרון 1 — שני מפרקי קרדן נפרדים (Dual Cardan / Two U-Joints)
+### פתרון 1 — שני מפרקי קרדן נפרדים (Dual Cardan / Two U-Joints)
 
 ![Dual Cardan joints](https://upload.wikimedia.org/wikipedia/commons/b/bb/Cardan-joint_intermediate-shaft_3D.png)
 
@@ -180,16 +180,6 @@ i_s=\frac{d\theta_{\mathrm{in}}}{d\delta}
 flowchart LR
  A["הגה"] --> B["מפרק קרדן ראשון — β₁"] --> C["ציר ביניים"] --> D["מפרק קרדן שני — β₂"] --> E["פיניון המסרק"]
 ```
-
-#### רכיב אפשרי לתצורה זו — RS PRO 790-6788
-
-מפרק יחיד עם מיסוב מחטים וקדח נומינלי 16 מ״מ. מוצג כאפשרות בלבד; התאמתו לרכב ולמפרק השני טרם אומתה.
-
-[דף הספק](https://il.rsdelivers.com/product/rs-pro/rs-pro-universal-joint-single-needle-roller-bore-16mm/7906788)
-
-<img src="https://media.rs-online.com/F7906788-01.jpg" alt="RS PRO 790-6788 universal joint" width="360">
-
-*תמונת המוצר: [RS](https://za.rs-online.com/web/p/universal-joints/7906788).*
 
 #### קינמטיקה ומשוואות
 
@@ -242,7 +232,7 @@ g_{\max}=\max(k,k^{-1})
 
 **מסקנה לתכנון:** אם נוכל למקם את ציר ההגה וציר הכניסה לפיניון במקביל, ציר הביניים יחבר ביניהם בתצורת Z, וזוויות העבודה יהיו שוות ($\beta_1=\beta_2$). בתיאום מופע מתאים נקבל העברה לינארית ביחס 1:1. כדאי לבדוק אם גאומטריית השלדה ומיקום המסרק מאפשרים תצורה זו. גם אם לא ניתן להשיג שוויון מדויק, רצוי לצמצם את ההפרש בין הזוויות כדי להקטין את הסטייה.
 
-### 4.2 פתרון 2 — מפרק קרדן כפול קומפקטי (Double Cardan Joint)
+### פתרון 2 — מפרק קרדן כפול קומפקטי (Double Cardan Joint)
 
 ![Double Cardan joint](https://upload.wikimedia.org/wikipedia/commons/8/8e/Cardan-joint_DIN808_type-D_w-arrangement_3D.png)
 
@@ -330,7 +320,7 @@ g=1,\qquad \varepsilon_g=0
 
 ---
 
-### 4.3 השוואת הפתרונות
+### השוואת הפתרונות
 
 | פתרון | לינאריות אידיאלית | תנאים גאומטריים | תמיכות והתקנה | דוגמת מגבלת זווית מוצר | שיקול מרכזי |
 | --- | --- | --- | --- | --- | --- |
