@@ -380,6 +380,10 @@ g=1,\qquad \varepsilon_g=0
 
 *תמונת המוצר: [KAZ Technologies](https://kaz-technologies.myshopify.com/products/steering-rack).*
 
+<img src="https://imgv2-1-f.scribdassets.com/img/document/783822197/original/19ceedc6d8/1?v=1" alt="KAZ steering rack cutaway — adjustable preload, shaft wipers, IGUS bearings and sealed pinion shaft" width="760">
+
+*חתך מכלול המסרק והפיניון: [שרטוט המקור של KAZ Technologies (PDF)](https://www.kaztechnologies.com/wp-content/uploads/Kaz-Steering-Rack-Cutaway.pdf). תצוגת התמונה מעותק מקוון של שרטוט היצרן.*
+
 | פרמטר | מפרט קטלוגי |
 | --- | --- |
 | יצרן | KAZ Technologies |
