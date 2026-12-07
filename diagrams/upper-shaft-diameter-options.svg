@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 480" width="780" height="480">
+<title>Uniform and stepped upper steering shafts</title>
+<desc>Two conceptual shaft geometries connecting a flange to a universal joint, with an illustrative bearing. Not to scale.</desc>
+<rect width="780" height="480" rx="12" fill="#181a1c"/>
+<g font-family="Arial, sans-serif" fill="#f8fafc">
+<text x="30" y="32" font-size="20" font-weight="bold">Option 1 — Uniform Shaft</text>
+<rect x="70" y="72" width="42" height="134" rx="6" fill="#64748b"/>
+<rect x="112" y="112" width="570" height="54" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+<rect x="347" y="81" width="52" height="116" rx="6" fill="#475569" fill-opacity=".5" stroke="#94a3b8" stroke-width="2"/>
+<path d="M35 139 H735" stroke="#e2e8f0" stroke-dasharray="9 8" opacity=".6" stroke-width="2"/>
+<text x="373" y="67" font-size="19" text-anchor="middle">Bearing</text>
+<text x="91" y="230" font-size="19" text-anchor="middle">Flange</text>
+<text x="373" y="220" font-size="19" text-anchor="middle">d₁ = D = d₂</text>
+<text x="641" y="230" font-size="19" text-anchor="middle">U-Joint side</text>
+<path d="M24 248 H756" stroke="#475569"/>
+<text x="30" y="280" font-size="20" font-weight="bold">Option 2 — Stepped Shaft</text>
+<rect x="70" y="306" width="42" height="134" rx="6" fill="#64748b"/>
+<path d="M112 351 H224 L255 329 H541 L572 351 H682 V395 H572 L541 417 H255 L224 395 H112 Z" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+<rect x="347" y="306" width="52" height="134" rx="6" fill="#475569" fill-opacity=".5" stroke="#94a3b8" stroke-width="2"/>
+<path d="M35 373 H735" stroke="#e2e8f0" stroke-dasharray="9 8" opacity=".6" stroke-width="2"/>
+<text x="373" y="299" font-size="19" text-anchor="middle">Bearing</text>
+<text x="165" y="339" font-size="20" text-anchor="middle">d₁</text>
+<text x="481" y="380" font-size="20" text-anchor="middle">D</text>
+<text x="626" y="339" font-size="20" text-anchor="middle">d₂</text>
+<text x="91" y="464" font-size="19" text-anchor="middle">Flange</text>
+<text x="641" y="464" font-size="19" text-anchor="middle">U-Joint side</text>
+</g></svg>
