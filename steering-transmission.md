@@ -2,7 +2,7 @@
 
 ## 1. המערכת הכללית (System Overview)
 
-![Steering system overview — research scope highlighted](steering-system-overview.svg)
+![Steering system overview — research scope highlighted](diagrams/steering-system-overview.svg)
 
 *איור עקרוני, ללא קנה מידה.*
 
