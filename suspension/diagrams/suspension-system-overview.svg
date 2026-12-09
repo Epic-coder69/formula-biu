@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 700" role="img" aria-labelledby="title desc">
+<title id="title">מערכת המתלים – רשת חיבורים מכאנית</title><desc id="desc">Original schematic of chassis, upper and lower wishbones, pushrod, rocker, spring and damper, upright, hub and wheel. Partial connection diagram.</desc>
+<rect width="840" height="700" rx="12" fill="#1b1b1b"/>
+<g font-family="Arial, sans-serif" fill="#ededed" text-anchor="middle">
+<text x="420" y="32" font-size="22" font-weight="bold">מערכת המתלים – רשת חיבורים מכאנית</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<path d="M145 178V260 M405 178V260 M670 178V230 M405 593V622" stroke="#8795a7"/>
+<path d="M145 340V527H405V340" stroke="#3b82f6"/>
+<path d="M670 300V330 M670 400V428 M405 415Q405 455 450 455H558" stroke="#e09a32"/>
+</g>
+<rect x="26" y="95" width="758" height="83" rx="13" fill="#252629" stroke="#8795a7" stroke-width="2.5"/>
+<text x="405" y="146" font-size="34" font-weight="bold">Chassis</text>
+<g fill="#1e2732" stroke="#3b82f6" stroke-width="2.5">
+<rect x="30" y="260" width="230" height="80" rx="12"/><rect x="290" y="260" width="230" height="80" rx="12"/>
+</g>
+<g font-size="24"><text x="145" y="293">Upper</text><text x="145" y="321">Wishbone</text><text x="405" y="293">Lower</text><text x="405" y="321">Wishbone</text></g>
+<g fill="#30291d" stroke="#e09a32" stroke-width="2.5"><rect x="558" y="230" width="224" height="70" rx="12"/><rect x="558" y="330" width="224" height="70" rx="12"/><rect x="558" y="428" width="224" height="65" rx="12"/></g>
+<g font-size="23"><text x="670" y="273">Spring / Damper</text><text x="670" y="373">Rocker</text><text x="670" y="468">Pushrod</text></g>
+<rect x="231" y="527" width="348" height="66" rx="12" fill="#1d291e" stroke="#16a34a" stroke-width="2.5"/><text x="405" y="569" font-size="27">Upright</text>
+<rect x="231" y="622" width="348" height="64" rx="12" fill="#252629" stroke="#8795a7" stroke-width="2.5"/><text x="405" y="663" font-size="27">Hub + Wheel</text>
+</g></svg>
