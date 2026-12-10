@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<defs>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#dce5ed"/><path d="M0 0V8" stroke="#a4b5c6" stroke-width="1.5"/></pattern>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e2ebf2"/><stop offset=".48" stop-color="#b9c9d7"/><stop offset="1" stop-color="#8299ad"/></linearGradient>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#22688a"/></marker>
+  <style>text{font-family:Arial,Helvetica,sans-serif;fill:#182e40} .t{font-size:25px;font-weight:700} .h{font-size:17px;font-weight:700} .l{font-size:14px} .s{font-size:12px;fill:#526779} .edge{stroke:#344c60;stroke-width:1.8;stroke-linejoin:round} .lead{stroke:#22688a;stroke-width:1.5;fill:none;marker-end:url(#arrow)} .axis{stroke:#8499aa;stroke-width:1;stroke-dasharray:12 5 2 5}</style>
+</defs>
+<rect width="1000" height="650" rx="10" fill="#f8fafc"/>
+<text class="t" x="30" y="39">Removable splined steering flange</text>
+<text class="s" x="31" y="61">Formula Student BIU | Section 2.3 | Concept layout — not to scale</text>
+<rect x="28" y="78" width="944" height="258" rx="6" fill="#fff" stroke="#d1dde5"/>
+<text class="h" x="48" y="105">A — Exploded interface (schematic side view)</text>
+<path class="axis" d="M65 211H930"/>
+<!-- flange disk and sleeve -->
+<path class="edge" fill="url(#steel)" d="M171 145H194V277H171Z"/>
+<path class="edge" fill="url(#steel)" d="M194 173H339V249H194Z"/>
+<ellipse class="edge" cx="339" cy="211" rx="16" ry="38" fill="#9eb1c1"/>
+<ellipse cx="339" cy="211" rx="10" ry="26" fill="#203749" stroke="#344c60" stroke-width="1.5"/>
+<g stroke="#e2ebf2" stroke-width="2.5">
+<path d="M339 185V192M346 191L344 197M349 203L345 205M349 219L345 217M346 231L344 225M339 237V230M332 231L334 225M329 219L333 217M329 203L333 205M332 191L334 197"/>
+</g>
+<!-- shaft -->
+<path class="edge" fill="url(#steel)" d="M456 185H551V196H571V185H661V179H911V243H661V237H571V226H551V237H456Z"/>
+<g stroke="#526b7e" stroke-width="1.4"><path d="M456 192H551M571 192H661M456 202H551M571 202H661M456 211H551M571 211H661M456 220H551M571 220H661M456 230H551M571 230H661"/></g>
+<rect x="551" y="196" width="20" height="30" fill="#8299ad"/>
+<path d="M434 211H377" class="lead" stroke-width="2.5"/>
+<text class="l" x="405" y="199" text-anchor="middle" fill="#22688a">Insert</text>
+<text class="l" x="58" y="129">Flange: 6 × 70 mm PCD</text><path class="lead" d="M157 132L182 151"/>
+<text class="l" x="214" y="151">Female spline</text><path class="lead" d="M306 154L335 187"/>
+<text class="l" x="446" y="151">Male spline</text><path class="lead" d="M502 154L504 188"/>
+<text class="l" x="586" y="151">Retaining groove</text><path class="lead" d="M603 155L563 195"/>
+<text class="l" x="776" y="268">Upper steering shaft</text><path class="lead" d="M795 255L795 239"/>
+<text class="s" x="48" y="315">Spline geometry is symbolic; tooth count, diameter and length are TBD.</text>
+<!-- assembled section -->
+<rect x="28" y="350" width="944" height="270" rx="6" fill="#fff" stroke="#d1dde5"/>
+<text class="h" x="48" y="378">B — Assembled interface / axial retention concept</text>
+<path class="axis" d="M85 486H930"/>
+<!-- flange in axial sectional view -->
+<path class="edge" fill="url(#hatch)" d="M166 414H190V434H540V460H190V469H166Z"/>
+<path class="edge" fill="url(#hatch)" d="M166 503H190V512H540V538H190V558H166Z"/>
+<!-- shaft seated in hub -->
+<path class="edge" fill="url(#steel)" d="M198 460H408V470H433V460H560V453H905V519H560V512H433V502H408V512H198Z"/>
+<path stroke="#627e92" stroke-width="1.2" d="M198 465H408M433 465H560M198 507H408M433 507H560"/>
+<!-- bolt cross-section outside root; bolt axis out of page -->
+<circle cx="420.5" cy="456.5" r="10" fill="#e8aa54" stroke="#95601b" stroke-width="2"/>
+<circle cx="420.5" cy="456.5" r="2" fill="#95601b"/>
+<path class="lead" d="M677 425H470L430 452"/>
+<text class="l" x="680" y="420">Tangential pinch bolt (section)</text>
+<text class="s" x="680" y="437">Captures groove; not a torque drive</text>
+<path class="lead" d="M654 548H469L427 505"/>
+<text class="l" x="659" y="550">Circumferential groove</text>
+<text class="s" x="659" y="568">Proposed; retention and strength TBD</text>
+<text class="l" x="48" y="577">Flange hub</text><path class="lead" d="M124 572L177 535"/>
+<text class="l" x="242" y="560">Spline engagement</text><path class="lead" d="M325 552L325 511"/>
+<text class="s" x="48" y="602">Section simplifies tooth profiles and clamp details. No weld between flange and shaft.</text>
+<text class="s" x="30" y="640">Concept only — verify positive locking, groove stress concentration, tolerances and competition rules before manufacture.</text>
+</svg>
